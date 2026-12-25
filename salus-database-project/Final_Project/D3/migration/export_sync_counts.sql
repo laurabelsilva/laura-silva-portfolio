@@ -2,9 +2,7 @@
 /*
  * Salus D3 - PostgreSQL Consistency Counts Export
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  *
  * PostgreSQL exports relational counts and monetary totals in cents.
  * MongoDB checks the same figures after embedding. Monetary totals are
