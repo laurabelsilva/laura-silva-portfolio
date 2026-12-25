@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
 # Salus D3 - PostgreSQL to MongoDB Migration
 #
-# @author Ana Paula Tavares 68081
-# @author Laura Silva 68469
-# @author Xiaoji Wu 59800
+# @author Laura Silva | Collaborative academic project developed by a team of three students.
 #
 # This script automates the migration in five steps:
 # 1. Export patient case files.
