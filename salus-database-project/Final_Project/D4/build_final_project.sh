@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
 # Salus D4 - Final Builder
 #
-# @author Ana Paula Tavares 68081
-# @author Laura Silva 68469
-# @author Xiaoji Wu 59800
+# @author Laura Silva | Collaborative academic project developed by a team of three students.
 #
 # Creates final_project/ without changing the original D1, D2, D3, or D4
 # files. The generated D3 migration outputs are deliberately excluded.
