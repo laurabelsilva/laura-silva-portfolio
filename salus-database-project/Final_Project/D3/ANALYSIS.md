@@ -2,9 +2,7 @@
 
 ## Authors
 
-- Ana Paula Tavares - 68081
-- Laura Silva - 68469
-- Xiaoji Wu - 59800
+- Laura Silva | Collaborative academic project developed by a team of three students.
 
 ## 1. What We Store in MongoDB
 
