@@ -3,9 +3,7 @@
  * Salus SQL Queries and Views
  * 5 views, 16 read queries, and 4 CRUD operations.
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  */
 
 -- D1 TO D2 QUERY CHANGES
