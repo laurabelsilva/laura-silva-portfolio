@@ -2,9 +2,7 @@
  * Candidate B-tree indexes for the five selected D4 queries.
  * Run only after collecting the original baseline.
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  */
 
 CREATE INDEX IF NOT EXISTS idx_ana_symptom_name_consultation
