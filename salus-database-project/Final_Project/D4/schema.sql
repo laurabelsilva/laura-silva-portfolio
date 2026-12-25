@@ -2,9 +2,7 @@
 /*
  * Database schema definition for the Salus project.
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  */
 
  -- =========================================================
