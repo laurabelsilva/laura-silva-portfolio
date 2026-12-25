@@ -2,9 +2,7 @@
  * Candidate MongoDB rewrites for five selected Salus queries.
  * The same Q6 date is used in the SQL and MongoDB baselines.
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  */
 
 const d4Today = '2024-02-01';
