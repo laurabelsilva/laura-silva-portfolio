@@ -2,9 +2,7 @@
  * Candidate MongoDB indexes for the selected D4 queries.
  * These indexes cover array fields, so MongoDB creates multikey indexes.
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  */
 
 /* 
