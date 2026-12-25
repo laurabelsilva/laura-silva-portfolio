@@ -3,9 +3,7 @@
  * These queries use the Salus D4 dataset and the fixed Q6 benchmark date.
  * Compare the complete results before measuring performance.
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  */
 
 -- Q1: group matching symptoms before joining patient names.
