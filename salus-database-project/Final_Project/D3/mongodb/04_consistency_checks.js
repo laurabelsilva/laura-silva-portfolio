@@ -2,9 +2,7 @@
 /*
  * Salus D3 - PostgreSQL to MongoDB Consistency Checks
  *
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  *
  * The migration exports PostgreSQL counts and monetary totals to SYNC_FILE.
  * The script fails if any equivalent MongoDB total differs.
