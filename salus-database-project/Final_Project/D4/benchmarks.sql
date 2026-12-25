@@ -2,9 +2,7 @@
  * D4 PostgreSQL benchmark for the Salus D4 dataset. Run on a separate D4 database.
  * One warm-up and five measured runs per query and stage.
  * In psql, \g repeats the most recently executed query.
- * @author Ana Paula Tavares 68081
- * @author Laura Silva 68469
- * @author Xiaoji Wu 59800
+ * @author Laura Silva | Collaborative academic project developed by a team of three students.
  */
 -- If an error occurs, psql stops to avoid producing unreliable results.
 \set ON_ERROR_STOP on
