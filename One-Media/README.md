@@ -1,29 +1,72 @@
-# One Media — Marketing & Media Communications
+# One Media — Marketing & Media Portfolio
 
-A collection of selected projects from my professional
-experience within the One Media group in Toronto, Canada.
+Toronto, Ontario, Canada
 
-Through my role at PAL Communications, I worked on
-marketing initiatives, media communications, entrepreneur
-outreach, interviews and digital content.
+## About One Media
 
-## Media Brands
+One Media is a Canadian media and publishing company with a portfolio of print and digital magazines covering business, leadership, lifestyle, beauty, wellness, and culture.
 
-- The Edge: A Leader's Show
-- The Edge, A Leader's Magazine
-- Elixuer
-- Débu Living
-- Blacs
+During my time with the company, I worked primarily across three publications: The Edge, A Leader's Magazine, Elixuer, and Débu Living.
 
-## Areas of Experience
+## My Role
 
-- Marketing and Communications
-- Entrepreneur Outreach
-- Interviews
-- Digital Marketing
-- Market Research
-- Media Content
+As part of a three-person marketing team, I had the opportunity to work across different areas of marketing, digital media, content creation, and guest outreach.
 
-## Website
+My role involved direct communication with entrepreneurs, business leaders, and industry professionals, as well as contributing to the development of the magazines' digital platforms and content.
 
-https://www.onemedialtd.com/
+## Main Responsibilities
+
+- Digital marketing across multiple magazine brands.
+- Direct email outreach to entrepreneurs, business leaders, and industry professionals.
+- Guest invitations and communication for interviews and media features.
+- Conducting telephone interviews for editorial articles and blog content.
+- Participating in and conducting selected video interviews.
+- Contributing to website development and design.
+- Creating social media content and promotional posts.
+- Video production and content creation.
+- Collaborating with a small marketing team across different publications and projects.
+
+## Publications
+
+### The Edge, A Leader's Magazine
+
+A Canadian business publication focused on entrepreneurship, leadership, innovation, technology, and finance.
+
+The Edge was the main publication I worked with, contributing to marketing activities, guest outreach, interviews, digital content, and website development.
+
+The publication also produces The Edge, A Leader's Show, an interview series featuring entrepreneurs, founders, and business leaders.
+
+- [Website](https://theedgeleaders.com/)
+- [Instagram](https://www.instagram.com/theedgemagazine/)
+- [YouTube](https://www.youtube.com/@TheEdgeALeadersMagazine)
+- [The Edge, A Leader's Show](https://theedgeleaders.com/show/)
+
+### Elixuer
+
+A magazine focused on women's lifestyle, beauty, wellness, personal development, and inspiring stories.
+
+I contributed to marketing activities, digital content, social media, and website development as part of the marketing team.
+
+- [Website](https://www.elixuer.com/)
+- [Instagram](https://www.instagram.com/elixuer/)
+- [Video Production](https://www.onemedialtd.com/video-production/)
+
+### Débu Living
+
+A lifestyle publication covering arts, culture, wellness, fitness, cuisine, and interior design.
+
+My work included marketing support, digital content creation, guest communication, and contributions to the publication's online presence.
+
+- [Website](https://www.debu.ca/)
+- [YouTube](https://www.youtube.com/@DebuLiving)
+- [Débu Living Show](https://www.debu.ca/livecast/)
+
+## Selected Work
+
+This section presents selected examples of video content, interviews, and marketing projects I contributed to during my time with One Media.
+
+All projects were developed collaboratively as part of a professional team.
+
+## Company Website
+
+[One Media Ltd.](https://www.onemedialtd.com/)
