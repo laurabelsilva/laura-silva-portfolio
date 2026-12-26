@@ -8,6 +8,8 @@ One Media is a Canadian media and publishing company with a portfolio of print a
 
 During my time with the company, I worked primarily across three publications: The Edge, A Leader's Magazine, Elixuer, and Débu Living.
 
+[One Media Website](https://www.onemedialtd.com/)
+
 ## My Role
 
 As part of the marketing team, I worked across multiple publications, contributing to digital marketing, content creation, website development, guest outreach, and video production.
@@ -39,7 +41,7 @@ The publication also produces The Edge, A Leader's Show, an interview series fea
 - [Website](https://theedgeleaders.com/)
 - [Instagram](https://www.instagram.com/theedgemagazine/)
 - [YouTube](https://www.youtube.com/@TheEdgeALeadersMagazine)
-- [The Edge, A Leader's Show](https://theedgeleaders.com/show/)
+- [LinkedIn](https://www.linkedin.com/company/the-edge-leaders-magazine/)
 
 ### Elixuer
 
@@ -49,7 +51,7 @@ I contributed to marketing activities, digital content, social media, and websit
 
 - [Website](https://www.elixuer.com/)
 - [Instagram](https://www.instagram.com/elixuer/)
-- [Video Production](https://www.onemedialtd.com/video-production/)
+- [LinkedIn](https://www.linkedin.com/company/elixuer/)
 
 ### Débu Living
 
@@ -59,14 +61,10 @@ My work included marketing support, digital content creation, guest communicatio
 
 - [Website](https://www.debu.ca/)
 - [YouTube](https://www.youtube.com/@DebuLiving)
-- [Débu Living Show](https://www.debu.ca/livecast/)
+- [LinkedIn](https://www.linkedin.com/company/debu-living/)
 
 ## Selected Work
 
 This section presents selected examples of video content, interviews, and marketing projects I contributed to during my time with One Media.
 
 All projects were developed collaboratively as part of a professional team.
-
-## Company Website
-
-[One Media Ltd.](https://www.onemedialtd.com/)
