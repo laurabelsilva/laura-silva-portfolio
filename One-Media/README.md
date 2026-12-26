@@ -50,7 +50,8 @@ A magazine focused on women's lifestyle, beauty, wellness, personal development,
 I contributed to marketing activities, digital content, social media, and website development as part of the marketing team.
 
 - [Website](https://www.elixuer.com/)
-- [Instagram](https://www.instagram.com/elixuer/)
+- [Instagram](https://www.instagram.com/elixuermagazine/)
+- [YouTube](https://www.youtube.com/@elixuer-magazine)
 - [LinkedIn](https://www.linkedin.com/company/elixuer/)
 
 ### Débu Living
@@ -60,6 +61,7 @@ A lifestyle publication covering arts, culture, wellness, fitness, cuisine, and 
 My work included marketing support, digital content creation, guest communication, and contributions to the publication's online presence.
 
 - [Website](https://www.debu.ca/)
+- [Instagram](https://www.instagram.com/debumagazine/)
 - [YouTube](https://www.youtube.com/@DebuLiving)
 - [LinkedIn](https://www.linkedin.com/company/debu-living/)
 
