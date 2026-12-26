@@ -10,9 +10,9 @@ During my time with the company, I worked primarily across three publications: T
 
 ## My Role
 
-As part of a three-person marketing team, I had the opportunity to work across different areas of marketing, digital media, content creation, and guest outreach.
+As part of the marketing team, I worked across multiple publications, contributing to digital marketing, content creation, website development, guest outreach, and video production.
 
-My role involved direct communication with entrepreneurs, business leaders, and industry professionals, as well as contributing to the development of the magazines' digital platforms and content.
+My role involved direct communication with entrepreneurs, business leaders, and industry professionals, as well as supporting the development of the magazines' digital presence and editorial content.
 
 ## Main Responsibilities
 
@@ -24,7 +24,7 @@ My role involved direct communication with entrepreneurs, business leaders, and 
 - Contributing to website development and design.
 - Creating social media content and promotional posts.
 - Video production and content creation.
-- Collaborating with a small marketing team across different publications and projects.
+- Collaborating across different publications and marketing projects.
 
 ## Publications
 
